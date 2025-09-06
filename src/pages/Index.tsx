@@ -10,49 +10,52 @@ const Index = () => {
     <div className="min-h-screen">
       {/* Hero Section */}
       <section 
-        className="relative min-h-screen flex items-center justify-center bg-cover bg-center bg-no-repeat"
+        className="relative min-h-screen flex items-center bg-cover bg-center bg-no-repeat"
         style={{
-          backgroundImage: 'linear-gradient(rgba(47, 134, 143, 0.7), rgba(47, 134, 143, 0.7)), url(/images/Picha.JPG)',
+          backgroundImage: 'url(/images/Picha.JPG)',
         }}
       >
-        <div className="absolute inset-0 bg-gradient-to-r from-[#2F868F]/80 to-[#0284c7]/80"></div>
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-white">
-          <AnimatedSection animation="slideUp" delay={200}>
-            <h1 className="text-4xl md:text-6xl font-bold mb-6 leading-tight">
-              Empowering Tanzanian Youth
-              <span className="block text-[#f97316]">Through Technology</span>
-            </h1>
-          </AnimatedSection>
-          
-          <AnimatedSection animation="slideUp" delay={400}>
-            <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 mb-8 max-w-3xl mx-auto">
-              <p className="text-xl md:text-2xl leading-relaxed">
-                Youth Tech is dedicated to bridging the digital divide by providing technology education, 
-                digital skills training, and opportunities for young Tanzanians to thrive in the digital age.
-              </p>
-            </div>
-          </AnimatedSection>
+        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-white">
+          <div className="max-w-4xl">
+            <AnimatedSection animation="slideUp" delay={200}>
+              <h1 className="text-4xl md:text-6xl font-bold mb-6 leading-tight text-left">
+                Empowering Tanzanian Youth
+                <span className="block text-[#f97316]">Through Technology</span>
+              </h1>
+            </AnimatedSection>
+            
+            <AnimatedSection animation="slideUp" delay={400}>
+              <div className="bg-blue-600/30 backdrop-blur-sm rounded-2xl p-6 mb-8 max-w-3xl">
+                <p className="text-xl md:text-2xl leading-relaxed text-left">
+                  Youth Tech is dedicated to bridging the digital divide by providing technology education, 
+                  digital skills training, and opportunities for young Tanzanians to thrive in the digital age.
+                </p>
+              </div>
+            </AnimatedSection>
 
-          <AnimatedSection animation="slideUp" delay={600}>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Link
-                to="/programs"
-                className="inline-flex items-center px-8 py-4 bg-gradient-to-r from-[#f97316] to-[#ea580c] text-white rounded-xl font-semibold hover:shadow-2xl hover:-translate-y-1 transition-all duration-300"
-              >
-                Our Programs
-              </Link>
-              <a
-                href="https://meta.wikimedia.org/wiki/Wikimedia_Community_Kilimanjaro"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center px-8 py-4 bg-white/20 backdrop-blur-sm text-white rounded-xl font-semibold hover:bg-white/30 hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 border border-white/30"
-              >
-                <BookOpen className="mr-2 h-5 w-5" />
-                Wikipedia Project
-                <ExternalLink className="ml-2 h-4 w-4" />
-              </a>
-            </div>
-          </AnimatedSection>
+            <AnimatedSection animation="slideUp" delay={600}>
+              <div className="flex flex-col sm:flex-row gap-4 justify-start">
+                <Link
+                  to="/programs"
+                  className="inline-flex items-center px-8 py-4 bg-gradient-to-r from-[#f97316] to-[#ea580c] text-white rounded-xl font-semibold hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 w-fit"
+                >
+                  Our Programs
+                </Link>
+                <div className="bg-blue-600/30 backdrop-blur-sm rounded-xl p-4 w-fit">
+                  <a
+                    href="https://meta.wikimedia.org/wiki/Wikimedia_Community_Kilimanjaro"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center px-4 py-2 text-white font-semibold hover:text-[#f97316] transition-all duration-300"
+                  >
+                    <BookOpen className="mr-2 h-5 w-5" />
+                    Wikipedia Project
+                    <ExternalLink className="ml-2 h-4 w-4" />
+                  </a>
+                </div>
+              </div>
+            </AnimatedSection>
+          </div>
         </div>
       </section>
 
